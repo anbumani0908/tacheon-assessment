@@ -1,0 +1,2 @@
+# Ignore sensitive GCP key files
+task-2/gcp-key.json
