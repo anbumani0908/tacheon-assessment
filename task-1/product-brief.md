@@ -1,7 +1,7 @@
 # Product Brief: Marketing Performance Intelligence Tool
 **Version:** 1.0 (Scoping Document)  
-**Author:** [Your Name]  
-**Date:** [Today's Date]
+**Author:** Anbumani V 
+**Date:** 28/05/2026
 
 ---
 
